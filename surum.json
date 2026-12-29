@@ -1,14 +1,14 @@
 {
- "surum": "1.4.1",
+ "surum": "1.4.2",
  "dosya": "OG_Chat.apk",
- "sha256": "c35b4ac2ea49eb830be8dec0c5f38ab76fa7cbde87bc52aecb999675e8fdde5e",
- "notlar": "- Ana ekran sadeleşti, üstteki resim kaldırıldı\n- Sohbet arka planları artık sade desenli, 9 seçenek, her ekranda tam net\n- Fotoğraf arka planlar kalktı, kendi fotoğrafını yine koyabilirsin\n- Uygulama boyutu 13 MB'tan 1,5 MB'a indi\n- Büyük dosya indirmede artık parçalar telefonda yer kaplamıyor",
+ "sha256": "4c3d7b1c533989289abb66cd310b727bb3f4414ea4f3338b88752f56c432dcc1",
+ "notlar": "- Yüksek çözünürlüklü 3 ay arka planı: Dolunay, Altın ay, Ay yüzeyi (gerçek fotoğraf)\n- \"OG Chat bağlı, bekliyor\" yazısı artık gizlenebiliyor, mesaj ve aramalar yine gelir\n- Görüşme sürerken çıkan bildirim ayrı bölüme alındı",
  "windows": {
-  "surum": "1.4.1",
+  "surum": "1.4.2",
   "dosya": "windows.asar",
   "kabuk": 2,
-  "imza": "qmMDbArNmKAA3jJJ7H9vThi4mm7y39mkY38B1wULf8MY63oUrnlHgoYHlnOjQSItfSlVqkWepliUuhMhAyeGAw==",
-  "notlar": "- Ana ekran sadeleşti, üstteki resim kaldırıldı\n- Sohbet arka planları artık sade desenli, 9 seçenek, her ekranda tam net\n- Fotoğraf arka planlar kalktı, kendi fotoğrafını yine koyabilirsin\n- Uygulama boyutu 13 MB'tan 1,5 MB'a indi\n- Büyük dosya indirmede artık parçalar telefonda yer kaplamıyor",
+  "imza": "RZbBEB0lPHms6u7rqE+Pot+RSFPIm48a1Q1s8XzBC4/eoux//BrgdSPNnfFQyO8bwqkAAKMeM5CtTIZpKNmsAQ==",
+  "notlar": "- Yüksek çözünürlüklü 3 ay arka planı: Dolunay, Altın ay, Ay yüzeyi (gerçek fotoğraf)",
   "url": "https://github.com/10UR66/og-chat/"
  }
 }
