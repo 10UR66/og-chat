@@ -1,6 +1,6 @@
 {
- "surum": "1.1.0",
+ "surum": "1.3.0",
  "dosya": "OG_Chat.apk",
- "sha256": "bc76f9eb5c81dcfb2acfcdb5fab5dcf6773f7933a34bdcb15acadf74d5d526cb",
- "notlar": "- Mesaj ve arama sesleri artık çalıyor, sesini ayarlardan seçebilirsin\n- Mesaj gönderince klavye kapanmıyor\n- 14 sohbet arka planı, kendi fotoğrafın ve 4 yeni renk\n- Dosyada boyut sınırı yok, video gönderme eklendi\n- Tek görünümlük fotoğraf ve video\n- Parolalı otomatik yedekleme"
+ "sha256": "fc43974c06c5b098d026e549c9839d8ea244238e729eafc3a532959a66ca13e6",
+ "notlar": "- Çevrim içi bilgisi artık doğru: uygulamadan çıkan kişi hemen çevrim dışı görünür\n- Mesaj bildirimi çubukta ve kilit ekranında adıyla çıkar; oradan yanıtlayabilirsin\n- 1.870 emoji, Türkçe arama, ten rengi ve istediğin emojiyle tepki\n- Başka uygulamalardan OG Chat'e paylaşma: APK, dosya, fotoğraf, video, bağlantı\n- İnen dosyayı doğrudan açma\n- Yeni uygulama simgesi\n- Yedekleme şifresini sen belirlersin, sohbete özel şifre koyabilirsin\n- Bilgisayarı telefona bağlama, mesaj sabitleme, daha net fotoğraf"
 }
