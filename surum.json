@@ -1,0 +1,6 @@
+{
+ "surum": "1.1.0",
+ "dosya": "OG_Chat.apk",
+ "sha256": "bc76f9eb5c81dcfb2acfcdb5fab5dcf6773f7933a34bdcb15acadf74d5d526cb",
+ "notlar": "- Mesaj ve arama sesleri artık çalıyor, sesini ayarlardan seçebilirsin\n- Mesaj gönderince klavye kapanmıyor\n- 14 sohbet arka planı, kendi fotoğrafın ve 4 yeni renk\n- Dosyada boyut sınırı yok, video gönderme eklendi\n- Tek görünümlük fotoğraf ve video\n- Parolalı otomatik yedekleme"
+}
