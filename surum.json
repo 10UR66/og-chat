@@ -1,6 +1,14 @@
 {
- "surum": "1.3.0",
+ "surum": "1.4.0",
  "dosya": "OG_Chat.apk",
- "sha256": "fc43974c06c5b098d026e549c9839d8ea244238e729eafc3a532959a66ca13e6",
- "notlar": "- Çevrim içi bilgisi artık doğru: uygulamadan çıkan kişi hemen çevrim dışı görünür\n- Mesaj bildirimi çubukta ve kilit ekranında adıyla çıkar; oradan yanıtlayabilirsin\n- 1.870 emoji, Türkçe arama, ten rengi ve istediğin emojiyle tepki\n- Başka uygulamalardan OG Chat'e paylaşma: APK, dosya, fotoğraf, video, bağlantı\n- İnen dosyayı doğrudan açma\n- Yeni uygulama simgesi\n- Yedekleme şifresini sen belirlersin, sohbete özel şifre koyabilirsin\n- Bilgisayarı telefona bağlama, mesaj sabitleme, daha net fotoğraf"
+ "sha256": "35acd4697b9e6065b6c783ab31e9ddc5506897afab722f2aefbaf186ee79547b",
+ "notlar": "- Yeni tasarım: gerçek fotoğraflar, daha net ve sade ekranlar\n- Fotoğrafta iki parmakla büyütme, yana kaydırarak gezme\n- Fotoğraf ve dosyaları başka uygulamalara paylaşma\n- Grup sesli ve görüntülü araması, 8 kişiye kadar\n- Görüşmede ekran paylaşma\n- 24 saatlik durum: yazı, fotoğraf, video\n- Çıkartmalar, kendi çıkartmanı yapma, klavyeden GIF\n- Konum gönderme, grupta etiketleme, kanallar\n- Sesli mesajı yazıya çevirme, mesaj çevirisi\n- Büyük dosyalar karşı taraf kapalıyken de iner (200 MB'a kadar)\n- Yeni sürümü uygulama kendisi haber verir",
+ "windows": {
+  "surum": "1.4.0",
+  "dosya": "windows.asar",
+  "kabuk": 2,
+  "imza": "xsZeTHcTn97Jhbx/Xl0Iy7FKIHZP5vE3R7dmUNF5/MQUh0EInkMEfgZr2BQAas208ZZQ3OXb5cEpE88DcUcOBA==",
+  "notlar": "- Yeni tasarım: gerçek fotoğraflar, daha net ve sade ekranlar\n- Fotoğrafta iki parmakla büyütme, yana kaydırarak gezme\n- Fotoğraf ve dosyaları başka uygulamalara paylaşma\n- Grup sesli ve görüntülü araması, 8 kişiye kadar\n- Görüşmede ekran paylaşma\n- 24 saatlik durum: yazı, fotoğraf, video\n- Çıkartmalar, kendi çıkartmanı yapma, klavyeden GIF\n- Konum gönderme, grupta etiketleme, kanallar\n- Sesli mesajı yazıya çevirme, mesaj çevirisi\n- Büyük dosyalar karşı taraf kapalıyken de iner (200 MB'a kadar)\n- Yeni sürümü uygulama kendisi haber verir",
+  "url": "https://github.com/10UR66/og-chat/"
+ }
 }
