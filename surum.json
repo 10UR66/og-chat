@@ -1,14 +1,14 @@
 {
- "surum": "1.4.0",
+ "surum": "1.4.1",
  "dosya": "OG_Chat.apk",
- "sha256": "35acd4697b9e6065b6c783ab31e9ddc5506897afab722f2aefbaf186ee79547b",
- "notlar": "- Yeni tasarım: gerçek fotoğraflar, daha net ve sade ekranlar\n- Fotoğrafta iki parmakla büyütme, yana kaydırarak gezme\n- Fotoğraf ve dosyaları başka uygulamalara paylaşma\n- Grup sesli ve görüntülü araması, 8 kişiye kadar\n- Görüşmede ekran paylaşma\n- 24 saatlik durum: yazı, fotoğraf, video\n- Çıkartmalar, kendi çıkartmanı yapma, klavyeden GIF\n- Konum gönderme, grupta etiketleme, kanallar\n- Sesli mesajı yazıya çevirme, mesaj çevirisi\n- Büyük dosyalar karşı taraf kapalıyken de iner (200 MB'a kadar)\n- Yeni sürümü uygulama kendisi haber verir",
+ "sha256": "c35b4ac2ea49eb830be8dec0c5f38ab76fa7cbde87bc52aecb999675e8fdde5e",
+ "notlar": "- Ana ekran sadeleşti, üstteki resim kaldırıldı\n- Sohbet arka planları artık sade desenli, 9 seçenek, her ekranda tam net\n- Fotoğraf arka planlar kalktı, kendi fotoğrafını yine koyabilirsin\n- Uygulama boyutu 13 MB'tan 1,5 MB'a indi\n- Büyük dosya indirmede artık parçalar telefonda yer kaplamıyor",
  "windows": {
-  "surum": "1.4.0",
+  "surum": "1.4.1",
   "dosya": "windows.asar",
   "kabuk": 2,
-  "imza": "xsZeTHcTn97Jhbx/Xl0Iy7FKIHZP5vE3R7dmUNF5/MQUh0EInkMEfgZr2BQAas208ZZQ3OXb5cEpE88DcUcOBA==",
-  "notlar": "- Yeni tasarım: gerçek fotoğraflar, daha net ve sade ekranlar\n- Fotoğrafta iki parmakla büyütme, yana kaydırarak gezme\n- Fotoğraf ve dosyaları başka uygulamalara paylaşma\n- Grup sesli ve görüntülü araması, 8 kişiye kadar\n- Görüşmede ekran paylaşma\n- 24 saatlik durum: yazı, fotoğraf, video\n- Çıkartmalar, kendi çıkartmanı yapma, klavyeden GIF\n- Konum gönderme, grupta etiketleme, kanallar\n- Sesli mesajı yazıya çevirme, mesaj çevirisi\n- Büyük dosyalar karşı taraf kapalıyken de iner (200 MB'a kadar)\n- Yeni sürümü uygulama kendisi haber verir",
+  "imza": "qmMDbArNmKAA3jJJ7H9vThi4mm7y39mkY38B1wULf8MY63oUrnlHgoYHlnOjQSItfSlVqkWepliUuhMhAyeGAw==",
+  "notlar": "- Ana ekran sadeleşti, üstteki resim kaldırıldı\n- Sohbet arka planları artık sade desenli, 9 seçenek, her ekranda tam net\n- Fotoğraf arka planlar kalktı, kendi fotoğrafını yine koyabilirsin\n- Uygulama boyutu 13 MB'tan 1,5 MB'a indi\n- Büyük dosya indirmede artık parçalar telefonda yer kaplamıyor",
   "url": "https://github.com/10UR66/og-chat/"
  }
 }

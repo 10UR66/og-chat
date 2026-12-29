@@ -4,9 +4,17 @@
 
 Android için uçtan uca şifreli mesajlaşma ve arama uygulaması.
 
-**[OG Chat 1.4.0 indir (APK)](https://github.com/10UR66/og-chat/raw/main/OG_Chat.apk)**
+**[OG Chat 1.4.1 indir (APK)](https://github.com/10UR66/og-chat/raw/main/OG_Chat.apk)**
 
 Android 8 ve üzeri gerekir. Sonraki sürümler uygulama içinden **Ayarlar > Güncelleme** ile yüklenir.
+
+## 1.4.1
+
+- Ana ekran sadeleşti, üstteki resim kaldırıldı
+- Sohbet arka planları artık sade desenli, 9 seçenek, her ekranda tam net
+- Fotoğraf arka planlar kalktı, kendi fotoğrafını yine koyabilirsin
+- Uygulama boyutu 13 MB'tan 1,5 MB'a indi
+- Büyük dosya indirmede artık parçalar telefonda yer kaplamıyor
 
 ## 1.4.0
 
@@ -44,7 +52,6 @@ Android 8 ve üzeri gerekir. Sonraki sürümler uygulama içinden **Ayarlar > G�
 
 ## Görseller ve açık kaynak
 
-- Ay yüzeyi, Dünya'nın gecesi ve Balon Bulutsusu: NASA
-- Diğer fotoğraflar: elementary OS ve Pop!_OS duvar kâğıtları (CC0, kamu malı, Unsplash ve Pexels lisansları; Ashim D'Silva, Tj Holowaychuk, Nattu Adnan ve diğerleri)
+- Arka plan desenindeki simgeler: Phosphor (MIT)
 - Simgeler: Phosphor (MIT), Lucide (ISC). Yazı tipi: Inter (OFL). Emoji adları: emojibase (MIT), Unicode CLDR
 - Büyük dosyalar telefonda şifrelenip açık Blossom depolarında (24242.io, nostr.download) geçici tutulur
