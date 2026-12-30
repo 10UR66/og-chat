@@ -1,14 +1,14 @@
 {
- "surum": "1.7.0",
+ "surum": "1.8.0",
  "dosya": "OG_Chat.apk",
- "sha256": "35faed1e2168fce770ce1c646a04d07b1c045af691a9c93a07eb9d0a67f74792",
- "notlar": "- Canlı konum ve uygulama içinde harita\n- Sohbetin bütün fotoğraf, dosya ve bağlantıları tek sayfada\n- Grupta yalnızca yöneticiler yazsın, açıklama, yöneticiliği geri alma\n- Görüşürken ikinci aramayı açma, bekletme\n- Görüntülü aramada arka plan bulanıklığı\n- WhatsApp geçmişini içeri alma\n- Ana ekran widget'ı\n- İngilizce, Almanca, Rusça\n- Ekran okuyucu desteği",
+ "sha256": "f77a8e7061186f49449e4eb879f45af64d8e28029fd6e283ca3a3a61cfac3888",
+ "notlar": "- Şifreleme anahtarları her gün yenileniyor\n- Gruplar 256, kanallar 1000 kişiye kadar\n- Gizli oylu anket ve bilgi yarışması\n- Aramada canlı altyazı (Android 13 ve üzeri)\n- Gruplarda yavaş mod\n- Emoji araması İngilizce, Almanca ve Rusça\n- Bilgisayardan canlı konum (yeni EXE ile)",
  "windows": {
-  "surum": "1.7.0",
+  "surum": "1.8.0",
   "dosya": "windows.asar",
   "kabuk": 2,
-  "imza": "kqZrI/E+uWAOH/okrrUJ1daBpisaHdX84eOLCqC/OAzUy7oQ1giu1P1Dd7DIIusfac37MBv+lIopxkkDqSd8Cw==",
-  "notlar": "- Canlı konum ve uygulama içinde harita\n- Sohbetin bütün fotoğraf, dosya ve bağlantıları tek sayfada\n- Grupta yalnızca yöneticiler yazsın, açıklama, yöneticiliği geri alma\n- Görüşürken ikinci aramayı açma, bekletme\n- Görüntülü aramada arka plan bulanıklığı\n- WhatsApp geçmişini içeri alma\n- Ana ekran widget'ı\n- İngilizce, Almanca, Rusça\n- Ekran okuyucu desteği",
+  "imza": "XYyFCZdcnKlug5+axVydlF6OnujlD1u9pD0TtUW6/o7rA84FpL6YtR/gmNO6wsBwr/dzfxGTFAMYJVYg2VtJCw==",
+  "notlar": "- Şifreleme anahtarları her gün yenileniyor\n- Gruplar 256, kanallar 1000 kişiye kadar\n- Gizli oylu anket ve bilgi yarışması\n- Aramada canlı altyazı (Android 13 ve üzeri)\n- Gruplarda yavaş mod\n- Emoji araması İngilizce, Almanca ve Rusça\n- Bilgisayardan canlı konum (yeni EXE ile)",
   "url": "https://github.com/10UR66/og-chat/"
  }
 }
