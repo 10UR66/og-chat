@@ -1,14 +1,14 @@
 {
- "surum": "1.9.0",
+ "surum": "1.9.1",
  "dosya": "OG_Chat.apk",
- "sha256": "fd8202c533d55d329cf21d7b9cab8b75111c69d879a453dd03f98cb68049927d",
- "notlar": "- Yeni tasarım: her sohbet rengini kişinin fotoğrafından alır\n- En çok yazıştıkların üstte büyük kartlarda\n- Yeni arama ekranı, konuştukça oynayan ses dalgası\n- Durumlar kaydırılan kartlarda\n- Kısa ve düzenli ayarlar\n- Koyu, aydınlık ya da telefona göre otomatik\n- Önceki tasarım: Ayarlar, Görünüm, Tasarım",
+ "sha256": "e97d66fe94fec180ca2ec1b4de5ee725c2fc7a903208718fbbc1e0c3159fcace",
+ "notlar": "- Kilit artık her çıkıp girişte sorar, süresini sen seçersin\n- Mavi tik her renkte net görünür, son mesajın altında Görüldü yazar\n- Sohbet baloncukları sadeleşti\n- Durumu yukarı kaydırıp emojiyle yanıtla\n- Yedekte kaç fotoğraf ve video olduğu yazar\n- Çıkartmalar ve hatırlatmalar da yedeklenir",
  "windows": {
-  "surum": "1.9.0",
+  "surum": "1.9.1",
   "dosya": "windows.asar",
   "kabuk": 2,
-  "imza": "UlycoHgwkU3OxDGNwHdKIszzwqWTMkQaV9ItWt5loPaKYxrhOUGfRbYNl5XUp/TXHwUb6266l+TOCvxzNaxEAQ==",
-  "notlar": "- Yeni tasarım: her sohbet rengini kişinin fotoğrafından alır\n- En çok yazıştıkların üstte büyük kartlarda\n- Yeni arama ekranı, konuştukça oynayan ses dalgası\n- Durumlar kaydırılan kartlarda\n- Kısa ve düzenli ayarlar\n- Koyu, aydınlık ya da telefona göre otomatik\n- Önceki tasarım: Ayarlar, Görünüm, Tasarım",
+  "imza": "XtqEsBaXo48v1BEU7i2sPKLGaB1A83kv64rW1Efk9NVtK5nlFdtsTjg/Cm6jTZNFR66ltH0zfuzPJQ9MPYx3DA==",
+  "notlar": "- Kilit artık her çıkıp girişte sorar, süresini sen seçersin\n- Mavi tik her renkte net görünür, son mesajın altında Görüldü yazar\n- Sohbet baloncukları sadeleşti\n- Durumu yukarı kaydırıp emojiyle yanıtla\n- Yedekte kaç fotoğraf ve video olduğu yazar\n- Çıkartmalar ve hatırlatmalar da yedeklenir",
   "url": "https://github.com/10UR66/og-chat/"
  }
 }
