@@ -4,9 +4,18 @@
 
 Android için uçtan uca şifreli mesajlaşma ve arama uygulaması.
 
-**[OG Chat 1.9.2 indir (APK)](https://github.com/10UR66/og-chat/raw/main/OG_Chat.apk)**
+**[OG Chat 1.9.3 indir (APK)](https://github.com/10UR66/og-chat/raw/main/OG_Chat.apk)**
 
 Android 8 ve üzeri gerekir. Sonraki sürümler uygulama içinden **Ayarlar > Güncelleme** ile yüklenir.
+
+## 1.9.3
+
+- Ana ekran bildiğin düzende: arama, süzgeçler, düz sohbet listesi
+- Bulanık zemin kalktı, düz ve net renkler, 4 renk seçeneği
+- Bütün simgeler ve desenler çizgisel, her ekranda net
+- 30 arka plan: 12 desen, 12 fotoğraf, 6 düz renk
+- Yeni, net emoji takımı
+- Kamerada iki parmakla yakınlaştırma, daha net fotoğraf
 
 ## 1.9.2
 
@@ -138,7 +147,7 @@ Android 8 ve üzeri gerekir. Sonraki sürümler uygulama içinden **Ayarlar > G�
 ## Görseller ve açık kaynak
 
 - Arka plan desenindeki simgeler: Phosphor (MIT)
-- Simgeler: Phosphor (MIT), Lucide (ISC). Yazı tipi: Roboto (OFL). GIF paketindeki hareketler: Microsoft Fluent Emoji (MIT). Manzara arka planları: CC0 fotoğraflar (Budgie duvar kâğıtları, Magdeleine). Emoji adları: emojibase (MIT), Unicode CLDR
+- Simgeler: Phosphor (MIT), Lucide (ISC). Yazı tipi: Roboto (OFL). GIF paketindeki hareketler: Microsoft Fluent Emoji (MIT). Emojiler: Noto Color Emoji (OFL). Fotoğraf arka planları elementary duvar kâğıtlarından: Ashim D'Silva, Martin Adams, Nattu Adnan, Tj Holowaychuk, Viktor Forgacs, Peter Thomas, David Emrich, Aniket Doele ve diğerleri (Unsplash, Pexels, CC0). Emoji adları: emojibase (MIT), Unicode CLDR
 - Büyük dosyalar telefonda şifrelenip açık Blossom depolarında (24242.io, nostr.download) geçici tutulur
 - Video küçültme: [Mediabunny](https://github.com/Vanilagy/mediabunny) (MPL-2.0)
 - Harita: © [OpenStreetMap](https://www.openstreetmap.org/copyright) katkıcıları (ODbL)

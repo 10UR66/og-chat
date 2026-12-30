@@ -1,14 +1,14 @@
 {
- "surum": "1.9.2",
+ "surum": "1.9.3",
  "dosya": "OG_Chat.apk",
- "sha256": "76f51018104a226a5a31aff2234f2abb847e7df2340a269b02dae7bfc1c99ae5",
- "notlar": "- Baştan sona yeni görünüm: renkli simgeler, tek yazı tipi, gündüz ve gece\n- Bekleyen mesajlar üstte büyük kartlarda\n- 16 yeni arka plan, kendi fotoğrafını koyma\n- Desen kilidi\n- 60 hazır GIF, kendi GIF'ini ekleme\n- Fotoğrafı istediğin yerden kırpma\n- Konumdan Google ve Yandex ile yol tarifi\n- Bağlantılarda resimli kart",
+ "sha256": "e8c2101e75f9de1ba94dfe4bfe88c3cf5515a191b345eac507e6b85aa683e61d",
+ "notlar": "- Ana ekran bildiğin düzende: arama, süzgeçler, düz sohbet listesi\n- Bulanık zemin kalktı, düz ve net renkler, 4 renk seçeneği\n- Bütün simgeler ve desenler çizgisel, her ekranda net\n- 30 arka plan: 12 desen, 12 fotoğraf, 6 düz renk\n- Yeni, net emoji takımı\n- Kamerada iki parmakla yakınlaştırma, daha net fotoğraf",
  "windows": {
-  "surum": "1.9.2",
+  "surum": "1.9.3",
   "dosya": "windows.asar",
   "kabuk": 2,
-  "imza": "KuSzKxx9zaSsBGtaqgJ7eHu10J0TuZsBzP3F5oztrUQuDhqbqh1bRNtQ9BNn0Kvsk9ro19OSfZhEJMnqNiYoDw==",
-  "notlar": "- Baştan sona yeni görünüm: renkli simgeler, tek yazı tipi, gündüz ve gece\n- Bekleyen mesajlar üstte büyük kartlarda\n- 16 yeni arka plan, kendi fotoğrafını koyma\n- Desen kilidi\n- 60 hazır GIF, kendi GIF'ini ekleme\n- Fotoğrafı istediğin yerden kırpma\n- Konumdan Google ve Yandex ile yol tarifi\n- Bağlantılarda resimli kart\n- Tıklanan ve yanıt yazılan bildirim için yeni EXE gerekir",
+  "imza": "wTWiLPxr+lJ9qv9M6k6r7Y+VGy6br785EnsyVnXKokper53dzREaZFXPHpsuHlLSux3NpTqIyvPCVhA1b92WCg==",
+  "notlar": "- Ana ekran bildiğin düzende: arama, süzgeçler, düz sohbet listesi\n- Bulanık zemin kalktı, düz ve net renkler, 4 renk seçeneği\n- Bütün simgeler ve desenler çizgisel, her ekranda net\n- 30 arka plan: 12 desen, 12 fotoğraf, 6 düz renk\n- Yeni, net emoji takımı\n- Kamerada iki parmakla yakınlaştırma, daha net fotoğraf",
   "url": "https://github.com/10UR66/og-chat/"
  }
 }
