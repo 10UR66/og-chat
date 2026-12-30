@@ -1,14 +1,14 @@
 {
- "surum": "1.8.0",
+ "surum": "1.9.0",
  "dosya": "OG_Chat.apk",
- "sha256": "f77a8e7061186f49449e4eb879f45af64d8e28029fd6e283ca3a3a61cfac3888",
- "notlar": "- Şifreleme anahtarları her gün yenileniyor\n- Gruplar 256, kanallar 1000 kişiye kadar\n- Gizli oylu anket ve bilgi yarışması\n- Aramada canlı altyazı (Android 13 ve üzeri)\n- Gruplarda yavaş mod\n- Emoji araması İngilizce, Almanca ve Rusça\n- Bilgisayardan canlı konum (yeni EXE ile)",
+ "sha256": "fd8202c533d55d329cf21d7b9cab8b75111c69d879a453dd03f98cb68049927d",
+ "notlar": "- Yeni tasarım: her sohbet rengini kişinin fotoğrafından alır\n- En çok yazıştıkların üstte büyük kartlarda\n- Yeni arama ekranı, konuştukça oynayan ses dalgası\n- Durumlar kaydırılan kartlarda\n- Kısa ve düzenli ayarlar\n- Koyu, aydınlık ya da telefona göre otomatik\n- Önceki tasarım: Ayarlar, Görünüm, Tasarım",
  "windows": {
-  "surum": "1.8.0",
+  "surum": "1.9.0",
   "dosya": "windows.asar",
   "kabuk": 2,
-  "imza": "XYyFCZdcnKlug5+axVydlF6OnujlD1u9pD0TtUW6/o7rA84FpL6YtR/gmNO6wsBwr/dzfxGTFAMYJVYg2VtJCw==",
-  "notlar": "- Şifreleme anahtarları her gün yenileniyor\n- Gruplar 256, kanallar 1000 kişiye kadar\n- Gizli oylu anket ve bilgi yarışması\n- Aramada canlı altyazı (Android 13 ve üzeri)\n- Gruplarda yavaş mod\n- Emoji araması İngilizce, Almanca ve Rusça\n- Bilgisayardan canlı konum (yeni EXE ile)",
+  "imza": "UlycoHgwkU3OxDGNwHdKIszzwqWTMkQaV9ItWt5loPaKYxrhOUGfRbYNl5XUp/TXHwUb6266l+TOCvxzNaxEAQ==",
+  "notlar": "- Yeni tasarım: her sohbet rengini kişinin fotoğrafından alır\n- En çok yazıştıkların üstte büyük kartlarda\n- Yeni arama ekranı, konuştukça oynayan ses dalgası\n- Durumlar kaydırılan kartlarda\n- Kısa ve düzenli ayarlar\n- Koyu, aydınlık ya da telefona göre otomatik\n- Önceki tasarım: Ayarlar, Görünüm, Tasarım",
   "url": "https://github.com/10UR66/og-chat/"
  }
 }
