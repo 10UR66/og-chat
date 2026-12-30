@@ -1,14 +1,14 @@
 {
- "surum": "1.9.1",
+ "surum": "1.9.2",
  "dosya": "OG_Chat.apk",
- "sha256": "e97d66fe94fec180ca2ec1b4de5ee725c2fc7a903208718fbbc1e0c3159fcace",
- "notlar": "- Kilit artık her çıkıp girişte sorar, süresini sen seçersin\n- Mavi tik her renkte net görünür, son mesajın altında Görüldü yazar\n- Sohbet baloncukları sadeleşti\n- Durumu yukarı kaydırıp emojiyle yanıtla\n- Yedekte kaç fotoğraf ve video olduğu yazar\n- Çıkartmalar ve hatırlatmalar da yedeklenir",
+ "sha256": "76f51018104a226a5a31aff2234f2abb847e7df2340a269b02dae7bfc1c99ae5",
+ "notlar": "- Baştan sona yeni görünüm: renkli simgeler, tek yazı tipi, gündüz ve gece\n- Bekleyen mesajlar üstte büyük kartlarda\n- 16 yeni arka plan, kendi fotoğrafını koyma\n- Desen kilidi\n- 60 hazır GIF, kendi GIF'ini ekleme\n- Fotoğrafı istediğin yerden kırpma\n- Konumdan Google ve Yandex ile yol tarifi\n- Bağlantılarda resimli kart",
  "windows": {
-  "surum": "1.9.1",
+  "surum": "1.9.2",
   "dosya": "windows.asar",
   "kabuk": 2,
-  "imza": "XtqEsBaXo48v1BEU7i2sPKLGaB1A83kv64rW1Efk9NVtK5nlFdtsTjg/Cm6jTZNFR66ltH0zfuzPJQ9MPYx3DA==",
-  "notlar": "- Kilit artık her çıkıp girişte sorar, süresini sen seçersin\n- Mavi tik her renkte net görünür, son mesajın altında Görüldü yazar\n- Sohbet baloncukları sadeleşti\n- Durumu yukarı kaydırıp emojiyle yanıtla\n- Yedekte kaç fotoğraf ve video olduğu yazar\n- Çıkartmalar ve hatırlatmalar da yedeklenir",
+  "imza": "KuSzKxx9zaSsBGtaqgJ7eHu10J0TuZsBzP3F5oztrUQuDhqbqh1bRNtQ9BNn0Kvsk9ro19OSfZhEJMnqNiYoDw==",
+  "notlar": "- Baştan sona yeni görünüm: renkli simgeler, tek yazı tipi, gündüz ve gece\n- Bekleyen mesajlar üstte büyük kartlarda\n- 16 yeni arka plan, kendi fotoğrafını koyma\n- Desen kilidi\n- 60 hazır GIF, kendi GIF'ini ekleme\n- Fotoğrafı istediğin yerden kırpma\n- Konumdan Google ve Yandex ile yol tarifi\n- Bağlantılarda resimli kart\n- Tıklanan ve yanıt yazılan bildirim için yeni EXE gerekir",
   "url": "https://github.com/10UR66/og-chat/"
  }
 }

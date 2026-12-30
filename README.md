@@ -4,9 +4,22 @@
 
 Android için uçtan uca şifreli mesajlaşma ve arama uygulaması.
 
-**[OG Chat 1.9.1 indir (APK)](https://github.com/10UR66/og-chat/raw/main/OG_Chat.apk)**
+**[OG Chat 1.9.2 indir (APK)](https://github.com/10UR66/og-chat/raw/main/OG_Chat.apk)**
 
 Android 8 ve üzeri gerekir. Sonraki sürümler uygulama içinden **Ayarlar > Güncelleme** ile yüklenir.
+
+## 1.9.2
+
+- Baştan sona yeni görünüm: renkli simgeler, tek yazı tipi, gündüz ve gece
+- Bekleyen mesajlar üstte büyük kartlarda
+- 16 yeni arka plan, kendi fotoğrafını koyma
+- Desen kilidi
+- 60 hazır GIF, kendi GIF'ini ekleme
+- Fotoğrafı istediğin yerden kırpma
+- Konumdan Google ve Yandex ile yol tarifi
+- Bağlantılarda resimli kart
+- Tarayıcı sürümü (docs klasörü)
+- Bilgisayarda tıklanan ve yanıt yazılan bildirim (yeni EXE ile)
 
 ## 1.9.1
 
@@ -124,9 +137,8 @@ Android 8 ve üzeri gerekir. Sonraki sürümler uygulama içinden **Ayarlar > G�
 
 ## Görseller ve açık kaynak
 
-- Ay arka planları: Tim McCartney (Unsplash) ve NASA, Pop!_OS duvar kâğıtlarından
 - Arka plan desenindeki simgeler: Phosphor (MIT)
-- Simgeler: Phosphor (MIT), Lucide (ISC). Yazı tipleri: Hanken Grotesk ve Inter (OFL). Emoji adları: emojibase (MIT), Unicode CLDR
+- Simgeler: Phosphor (MIT), Lucide (ISC). Yazı tipi: Roboto (OFL). GIF paketindeki hareketler: Microsoft Fluent Emoji (MIT). Manzara arka planları: CC0 fotoğraflar (Budgie duvar kâğıtları, Magdeleine). Emoji adları: emojibase (MIT), Unicode CLDR
 - Büyük dosyalar telefonda şifrelenip açık Blossom depolarında (24242.io, nostr.download) geçici tutulur
 - Video küçültme: [Mediabunny](https://github.com/Vanilagy/mediabunny) (MPL-2.0)
 - Harita: © [OpenStreetMap](https://www.openstreetmap.org/copyright) katkıcıları (ODbL)
