@@ -1,14 +1,14 @@
 {
- "surum": "1.5.0",
+ "surum": "1.6.0",
  "dosya": "OG_Chat.apk",
- "sha256": "4f04ecdaf283a69a0177be35982eb29bd8834846d8d3dfa3a4c4d7fa7d183c75",
- "notlar": "- Birden çok mesaj seçip silme, iletme\n- Fotoğraf kırpma, çizme, yazı yazma\n- Bağlantı önizlemesi ve albüm\n- Kalın, italik, üstü çizili yazı\n- Büyük videoyu küçülterek gönderme\n- Net profil fotoğrafı, dokununca tam ekran\n- Görüşme sürerken küçük pencere\n- Cevapsız aramaya sesli veya görüntülü not\n- Yabancı arayınca adı ve nedeni sorulur",
+ "sha256": "c6c8f9e2cec167a1f274fabdfd3f125b854c72acf7bffc848de88b6c15f9426a",
+ "notlar": "- Titret: karşı telefonu titreştirir\n- Okununca mavi tik, kapalı telefona da çift tik\n- Klavye açıkken son mesaj görünür\n- Durum kendi sekmesinde, emojiler küçüldü\n- Kullanıcı adı, grup bağlantısı, etiketler\n- Etkinlik, ortak liste, hatırlatma\n- Belge tarayıp PDF gönderme\n- Klasörler, kişiye özel ses, depolama\n- Tekrarlayan zamanlı mesaj\n- Uygulama şifresi ve sahte şifre",
  "windows": {
-  "surum": "1.5.0",
+  "surum": "1.6.0",
   "dosya": "windows.asar",
   "kabuk": 2,
-  "imza": "d5djM/fwEhaWpiITabityYCuppnqlgXr3dPds04iW4w+j87sKDJ0gdcko51WK6JlnmTTviSoVFdHberlCHLQCA==",
-  "notlar": "- Birden çok mesaj seçip silme, iletme\n- Fotoğraf kırpma, çizme, yazı yazma\n- Bağlantı önizlemesi ve albüm\n- Kalın, italik, üstü çizili yazı\n- Büyük videoyu küçülterek gönderme\n- Net profil fotoğrafı, dokununca tam ekran\n- Görüşme sürerken küçük pencere\n- Cevapsız aramaya sesli veya görüntülü not\n- Yabancı arayınca adı ve nedeni sorulur",
+  "imza": "vQCzC0TD9yD9x6ohnSpYCkawKB80IwSd5C9q3nfARclblW4T94DrBoRDGbLHkm1LwHNBQrRZ939VMbNLbsBiAw==",
+  "notlar": "- Titret: karşı telefonu titreştirir\n- Okununca mavi tik, kapalı telefona da çift tik\n- Klavye açıkken son mesaj görünür\n- Durum kendi sekmesinde, emojiler küçüldü\n- Kullanıcı adı, grup bağlantısı, etiketler\n- Etkinlik, ortak liste, hatırlatma\n- Belge tarayıp PDF gönderme\n- Klasörler, kişiye özel ses, depolama\n- Tekrarlayan zamanlı mesaj\n- Uygulama şifresi ve sahte şifre",
   "url": "https://github.com/10UR66/og-chat/"
  }
 }
