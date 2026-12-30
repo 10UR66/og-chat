@@ -4,9 +4,21 @@
 
 Android için uçtan uca şifreli mesajlaşma ve arama uygulaması.
 
-**[OG Chat 1.6.0 indir (APK)](https://github.com/10UR66/og-chat/raw/main/OG_Chat.apk)**
+**[OG Chat 1.7.0 indir (APK)](https://github.com/10UR66/og-chat/raw/main/OG_Chat.apk)**
 
 Android 8 ve üzeri gerekir. Sonraki sürümler uygulama içinden **Ayarlar > Güncelleme** ile yüklenir.
+
+## 1.7.0
+
+- Canlı konum ve uygulama içinde harita
+- Sohbetin bütün fotoğraf, dosya ve bağlantıları tek sayfada
+- Grupta yalnızca yöneticiler yazsın, açıklama, yöneticiliği geri alma
+- Görüşürken ikinci aramayı açma, bekletme
+- Görüntülü aramada arka plan bulanıklığı
+- WhatsApp geçmişini içeri alma
+- Ana ekran widget'ı
+- İngilizce, Almanca, Rusça
+- Ekran okuyucu desteği
 
 ## 1.6.0
 
@@ -88,3 +100,5 @@ Android 8 ve üzeri gerekir. Sonraki sürümler uygulama içinden **Ayarlar > G�
 - Simgeler: Phosphor (MIT), Lucide (ISC). Yazı tipi: Inter (OFL). Emoji adları: emojibase (MIT), Unicode CLDR
 - Büyük dosyalar telefonda şifrelenip açık Blossom depolarında (24242.io, nostr.download) geçici tutulur
 - Video küçültme: [Mediabunny](https://github.com/Vanilagy/mediabunny) (MPL-2.0)
+- Harita: © [OpenStreetMap](https://www.openstreetmap.org/copyright) katkıcıları (ODbL)
+- Arka plan bulanıklaştırma: MediaPipe Selfie Segmentation (Apache-2.0). Zip okuma: fflate (MIT)

@@ -1,14 +1,14 @@
 {
- "surum": "1.6.0",
+ "surum": "1.7.0",
  "dosya": "OG_Chat.apk",
- "sha256": "c6c8f9e2cec167a1f274fabdfd3f125b854c72acf7bffc848de88b6c15f9426a",
- "notlar": "- Titret: karşı telefonu titreştirir\n- Okununca mavi tik, kapalı telefona da çift tik\n- Klavye açıkken son mesaj görünür\n- Durum kendi sekmesinde, emojiler küçüldü\n- Kullanıcı adı, grup bağlantısı, etiketler\n- Etkinlik, ortak liste, hatırlatma\n- Belge tarayıp PDF gönderme\n- Klasörler, kişiye özel ses, depolama\n- Tekrarlayan zamanlı mesaj\n- Uygulama şifresi ve sahte şifre",
+ "sha256": "35faed1e2168fce770ce1c646a04d07b1c045af691a9c93a07eb9d0a67f74792",
+ "notlar": "- Canlı konum ve uygulama içinde harita\n- Sohbetin bütün fotoğraf, dosya ve bağlantıları tek sayfada\n- Grupta yalnızca yöneticiler yazsın, açıklama, yöneticiliği geri alma\n- Görüşürken ikinci aramayı açma, bekletme\n- Görüntülü aramada arka plan bulanıklığı\n- WhatsApp geçmişini içeri alma\n- Ana ekran widget'ı\n- İngilizce, Almanca, Rusça\n- Ekran okuyucu desteği",
  "windows": {
-  "surum": "1.6.0",
+  "surum": "1.7.0",
   "dosya": "windows.asar",
   "kabuk": 2,
-  "imza": "vQCzC0TD9yD9x6ohnSpYCkawKB80IwSd5C9q3nfARclblW4T94DrBoRDGbLHkm1LwHNBQrRZ939VMbNLbsBiAw==",
-  "notlar": "- Titret: karşı telefonu titreştirir\n- Okununca mavi tik, kapalı telefona da çift tik\n- Klavye açıkken son mesaj görünür\n- Durum kendi sekmesinde, emojiler küçüldü\n- Kullanıcı adı, grup bağlantısı, etiketler\n- Etkinlik, ortak liste, hatırlatma\n- Belge tarayıp PDF gönderme\n- Klasörler, kişiye özel ses, depolama\n- Tekrarlayan zamanlı mesaj\n- Uygulama şifresi ve sahte şifre",
+  "imza": "kqZrI/E+uWAOH/okrrUJ1daBpisaHdX84eOLCqC/OAzUy7oQ1giu1P1Dd7DIIusfac37MBv+lIopxkkDqSd8Cw==",
+  "notlar": "- Canlı konum ve uygulama içinde harita\n- Sohbetin bütün fotoğraf, dosya ve bağlantıları tek sayfada\n- Grupta yalnızca yöneticiler yazsın, açıklama, yöneticiliği geri alma\n- Görüşürken ikinci aramayı açma, bekletme\n- Görüntülü aramada arka plan bulanıklığı\n- WhatsApp geçmişini içeri alma\n- Ana ekran widget'ı\n- İngilizce, Almanca, Rusça\n- Ekran okuyucu desteği",
   "url": "https://github.com/10UR66/og-chat/"
  }
 }
