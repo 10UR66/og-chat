@@ -1,7 +1,7 @@
 {
  "surum": "1.9.5",
  "dosya": "OG_Chat.apk",
- "sha256": "226539db3f4fd80fb0bc197eb70889bb17b5ae377eaf369cb7da51e275f52d65",
+ "sha256": "ae25bd82842233a17d232699b2ded780b1d457aff3518d5a7495edf62d485816",
  "html": "9c1aecc3f9d2744ee138c11f9dd1dba54de120865834f18506f7f61a8e39ae2d",
  "notlar": "- Son görülme artık doğru: karşı taraf kapalıyken girsen de görünür\n- Gitmeyen mesaj kendiliğinden yeniden denenir, 3 yedek sunucu eklendi\n- Simgede okunmamış mesaj sayısı ve sayılı simge\n- Çıkış yap seçeneği\n- Tarayıcı dosyası yeni sürümü haber verir ve indirir",
  "windows": {
@@ -11,5 +11,6 @@
   "imza": "NTPM8lVjj1dqbeKUdTXunSSAZKCwRIVKqWd4Ue23k7RIwX762qqddOet4tep+4KYojFrfqgB3QsGlRgYQZJNBA==",
   "notlar": "- Son görülme artık doğru: karşı taraf kapalıyken girsen de görünür\n- Gitmeyen mesaj kendiliğinden yeniden denenir, 3 yedek sunucu eklendi\n- Simgede okunmamış mesaj sayısı ve sayılı simge\n- Çıkış yap seçeneği\n- Tarayıcı dosyası yeni sürümü haber verir ve indirir",
   "url": "https://github.com/10UR66/og-chat/"
- }
+ },
+ "yapi": 18
 }
