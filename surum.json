@@ -1,14 +1,15 @@
 {
- "surum": "1.9.3",
+ "surum": "1.9.5",
  "dosya": "OG_Chat.apk",
- "sha256": "e8c2101e75f9de1ba94dfe4bfe88c3cf5515a191b345eac507e6b85aa683e61d",
- "notlar": "- Ana ekran bildiğin düzende: arama, süzgeçler, düz sohbet listesi\n- Bulanık zemin kalktı, düz ve net renkler, 4 renk seçeneği\n- Bütün simgeler ve desenler çizgisel, her ekranda net\n- 30 arka plan: 12 desen, 12 fotoğraf, 6 düz renk\n- Yeni, net emoji takımı\n- Kamerada iki parmakla yakınlaştırma, daha net fotoğraf",
+ "sha256": "226539db3f4fd80fb0bc197eb70889bb17b5ae377eaf369cb7da51e275f52d65",
+ "html": "9c1aecc3f9d2744ee138c11f9dd1dba54de120865834f18506f7f61a8e39ae2d",
+ "notlar": "- Son görülme artık doğru: karşı taraf kapalıyken girsen de görünür\n- Gitmeyen mesaj kendiliğinden yeniden denenir, 3 yedek sunucu eklendi\n- Simgede okunmamış mesaj sayısı ve sayılı simge\n- Çıkış yap seçeneği\n- Tarayıcı dosyası yeni sürümü haber verir ve indirir",
  "windows": {
-  "surum": "1.9.3",
+  "surum": "1.9.5",
   "dosya": "windows.asar",
   "kabuk": 2,
-  "imza": "wTWiLPxr+lJ9qv9M6k6r7Y+VGy6br785EnsyVnXKokper53dzREaZFXPHpsuHlLSux3NpTqIyvPCVhA1b92WCg==",
-  "notlar": "- Ana ekran bildiğin düzende: arama, süzgeçler, düz sohbet listesi\n- Bulanık zemin kalktı, düz ve net renkler, 4 renk seçeneği\n- Bütün simgeler ve desenler çizgisel, her ekranda net\n- 30 arka plan: 12 desen, 12 fotoğraf, 6 düz renk\n- Yeni, net emoji takımı\n- Kamerada iki parmakla yakınlaştırma, daha net fotoğraf",
+  "imza": "NTPM8lVjj1dqbeKUdTXunSSAZKCwRIVKqWd4Ue23k7RIwX762qqddOet4tep+4KYojFrfqgB3QsGlRgYQZJNBA==",
+  "notlar": "- Son görülme artık doğru: karşı taraf kapalıyken girsen de görünür\n- Gitmeyen mesaj kendiliğinden yeniden denenir, 3 yedek sunucu eklendi\n- Simgede okunmamış mesaj sayısı ve sayılı simge\n- Çıkış yap seçeneği\n- Tarayıcı dosyası yeni sürümü haber verir ve indirir",
   "url": "https://github.com/10UR66/og-chat/"
  }
 }
