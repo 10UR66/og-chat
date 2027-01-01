@@ -1,16 +1,16 @@
 {
- "surum": "1.9.5",
+ "surum": "1.9.6",
+ "yapi": 19,
  "dosya": "OG_Chat.apk",
- "sha256": "ae25bd82842233a17d232699b2ded780b1d457aff3518d5a7495edf62d485816",
- "html": "9c1aecc3f9d2744ee138c11f9dd1dba54de120865834f18506f7f61a8e39ae2d",
- "notlar": "- Son görülme artık doğru: karşı taraf kapalıyken girsen de görünür\n- Gitmeyen mesaj kendiliğinden yeniden denenir, 3 yedek sunucu eklendi\n- Simgede okunmamış mesaj sayısı ve sayılı simge\n- Çıkış yap seçeneği\n- Tarayıcı dosyası yeni sürümü haber verir ve indirir",
+ "sha256": "d8213dcd6dc7bbcec2afa0a397bfabfb8ff6bb209beb1e92d5a69061df1771f1",
+ "html": "ba6ca500f7cb362062cce39644d18002a3946422fd0a904d050b352aecf075f8",
+ "notlar": "- Kaçan mesaj bildirimleri düzeltildi\n- Fotoğraf ve video artık telefonun kendi kamerasıyla: yakınlaştırma ve tam kalite\n- Fotoğraflar daha net gider, Özgün seçeneğiyle hiç küçülmez\n- Telefon uygulamayı durdurursa ana ekranda uyarı ve düzeltme adımları\n- Simgedeki sayı için deneme düğmesi",
  "windows": {
-  "surum": "1.9.5",
+  "surum": "1.9.6",
   "dosya": "windows.asar",
   "kabuk": 2,
-  "imza": "NTPM8lVjj1dqbeKUdTXunSSAZKCwRIVKqWd4Ue23k7RIwX762qqddOet4tep+4KYojFrfqgB3QsGlRgYQZJNBA==",
-  "notlar": "- Son görülme artık doğru: karşı taraf kapalıyken girsen de görünür\n- Gitmeyen mesaj kendiliğinden yeniden denenir, 3 yedek sunucu eklendi\n- Simgede okunmamış mesaj sayısı ve sayılı simge\n- Çıkış yap seçeneği\n- Tarayıcı dosyası yeni sürümü haber verir ve indirir",
+  "imza": "KqOnoOECf3cAJFboe+zs9pRFrPYxxu/2UNbgkblxAaJT6pfolLGUuLBg/9EIwYywWGhWkQomPQM7kDBx9B8EDQ==",
+  "notlar": "- Kaçan mesaj bildirimleri düzeltildi\n- Fotoğraf ve video artık telefonun kendi kamerasıyla: yakınlaştırma ve tam kalite\n- Fotoğraflar daha net gider, Özgün seçeneğiyle hiç küçülmez\n- Telefon uygulamayı durdurursa ana ekranda uyarı ve düzeltme adımları\n- Simgedeki sayı için deneme düğmesi",
   "url": "https://github.com/10UR66/og-chat/"
- },
- "yapi": 18
+ }
 }

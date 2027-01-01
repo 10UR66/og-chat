@@ -4,9 +4,17 @@
 
 Android için uçtan uca şifreli mesajlaşma ve arama uygulaması.
 
-**[OG Chat 1.9.5 indir (APK)](https://github.com/10UR66/og-chat/raw/main/OG_Chat.apk)**
+**[OG Chat 1.9.6 indir (APK)](https://github.com/10UR66/og-chat/raw/main/OG_Chat.apk)**
 
 Android 8 ve üzeri gerekir. Sonraki sürümler uygulama içinden **Ayarlar > Güncelleme** ile yüklenir.
+
+## 1.9.6
+
+- Kaçan mesaj bildirimleri düzeltildi
+- Fotoğraf ve video artık telefonun kendi kamerasıyla: yakınlaştırma ve tam kalite
+- Fotoğraflar daha net gider, Özgün seçeneğiyle hiç küçülmez
+- Telefon uygulamayı durdurursa ana ekranda uyarı ve düzeltme adımları
+- Simgedeki sayı için deneme düğmesi
 
 ## 1.9.5
 
