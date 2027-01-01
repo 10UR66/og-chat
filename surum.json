@@ -9,7 +9,7 @@
   "surum": "1.9.6",
   "dosya": "windows.asar",
   "kabuk": 2,
-  "imza": "KqOnoOECf3cAJFboe+zs9pRFrPYxxu/2UNbgkblxAaJT6pfolLGUuLBg/9EIwYywWGhWkQomPQM7kDBx9B8EDQ==",
+  "imza": "INGb8+ShH9sjAi19ZlKEHUu9zUFtDmv+4HSpjRG+Ajf4tIs3g11HA022K/bl+m6gZrTM13t/JVwriuofkGIHDA==",
   "notlar": "- Kaçan mesaj bildirimleri düzeltildi\n- Fotoğraf ve video artık telefonun kendi kamerasıyla: yakınlaştırma ve tam kalite\n- Fotoğraflar daha net gider, Özgün seçeneğiyle hiç küçülmez\n- Telefon uygulamayı durdurursa ana ekranda uyarı ve düzeltme adımları\n- Simgedeki sayı için deneme düğmesi",
   "url": "https://github.com/10UR66/og-chat/"
  }
