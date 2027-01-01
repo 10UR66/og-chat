@@ -1,16 +1,16 @@
 {
- "surum": "1.9.6",
- "yapi": 19,
+ "surum": "1.9.7",
+ "yapi": 20,
  "dosya": "OG_Chat.apk",
- "sha256": "d8213dcd6dc7bbcec2afa0a397bfabfb8ff6bb209beb1e92d5a69061df1771f1",
- "html": "ba6ca500f7cb362062cce39644d18002a3946422fd0a904d050b352aecf075f8",
- "notlar": "- Kaçan mesaj bildirimleri düzeltildi\n- Fotoğraf ve video artık telefonun kendi kamerasıyla: yakınlaştırma ve tam kalite\n- Fotoğraflar daha net gider, Özgün seçeneğiyle hiç küçülmez\n- Telefon uygulamayı durdurursa ana ekranda uyarı ve düzeltme adımları\n- Simgedeki sayı için deneme düğmesi",
+ "sha256": "a0e6ae5e53f432c47e746e3fa14af0fc49a5b8071c2db95af0eaa4f20ee59ff3",
+ "html": "837bbf18676f7aed57d3ca65e3941bd5f1a8e81216513d66ef0b26e61cb3aae6",
+ "notlar": "- Yeni kamera: dokun çek, basılı tut video kaydet, yukarı kaydırıp yakınlaştır\n- Flaş, ön ve arka kamera, son fotoğraflar şeridi, istersen telefonun kendi kamerası\n- Aramalar mobil internette de bağlanır, iki telefon birbirini göremezse şifreli aktarma devreye girer",
  "windows": {
-  "surum": "1.9.6",
+  "surum": "1.9.7",
   "dosya": "windows.asar",
   "kabuk": 2,
-  "imza": "INGb8+ShH9sjAi19ZlKEHUu9zUFtDmv+4HSpjRG+Ajf4tIs3g11HA022K/bl+m6gZrTM13t/JVwriuofkGIHDA==",
-  "notlar": "- Kaçan mesaj bildirimleri düzeltildi\n- Fotoğraf ve video artık telefonun kendi kamerasıyla: yakınlaştırma ve tam kalite\n- Fotoğraflar daha net gider, Özgün seçeneğiyle hiç küçülmez\n- Telefon uygulamayı durdurursa ana ekranda uyarı ve düzeltme adımları\n- Simgedeki sayı için deneme düğmesi",
+  "imza": "HAU8loxd6G3g1d6vejDGUVojhB5rLyTn6UtrIYZPzPn7lPqfgHAW4wKNfXYIkkdbjThF1EkNmmjwSUpvmlgWCA==",
+  "notlar": "- Aramalar her ağda bağlanır, iki taraf birbirini göremezse şifreli aktarma devreye girer",
   "url": "https://github.com/10UR66/og-chat/"
  }
 }
