@@ -1,16 +1,16 @@
 {
- "surum": "1.9.7",
- "yapi": 20,
+ "surum": "1.9.8",
+ "yapi": 21,
  "dosya": "OG_Chat.apk",
- "sha256": "a0e6ae5e53f432c47e746e3fa14af0fc49a5b8071c2db95af0eaa4f20ee59ff3",
- "html": "837bbf18676f7aed57d3ca65e3941bd5f1a8e81216513d66ef0b26e61cb3aae6",
- "notlar": "- Yeni kamera: dokun çek, basılı tut video kaydet, yukarı kaydırıp yakınlaştır\n- Flaş, ön ve arka kamera, son fotoğraflar şeridi, istersen telefonun kendi kamerası\n- Aramalar mobil internette de bağlanır, iki telefon birbirini göremezse şifreli aktarma devreye girer",
+ "sha256": "abed33d1fa6db0b5e20ce0b7117110110127fb451328cd4535ad37eb2221bd8b",
+ "html": "ab5cb3af23da4697fa520197b128fcd8518b1bbe7b3c27a5bd6861bed6dfc25a",
+ "notlar": "- Mesajlar artık kendi sunucumuzdan geçer, yedek yollar arkada hazır bekler\n- Sunucu ayarları kalktı, bağlantıyı uygulama yönetir\n- Güncellemede yüzde ve Kur düğmesi, kopan indirme kaldığı yerden sürer\n- Oppo, Realme ve OnePlus için sayılı simge anlatımı",
  "windows": {
-  "surum": "1.9.7",
+  "surum": "1.9.8",
   "dosya": "windows.asar",
   "kabuk": 2,
-  "imza": "HAU8loxd6G3g1d6vejDGUVojhB5rLyTn6UtrIYZPzPn7lPqfgHAW4wKNfXYIkkdbjThF1EkNmmjwSUpvmlgWCA==",
-  "notlar": "- Aramalar her ağda bağlanır, iki taraf birbirini göremezse şifreli aktarma devreye girer",
+  "imza": "EyPYEsbAHS7Jp5XJbs8OdYsHIpgAH8TA564nWpaWRwfV754CJsGOvh2MIo5nwDos89EGbAIKfXc2iYh4HktbBQ==",
+  "notlar": "- Mesajlar artık kendi sunucumuzdan geçer, yedek yollar arkada hazır bekler\n- Sunucu ayarları kalktı, bağlantıyı program yönetir",
   "url": "https://github.com/10UR66/og-chat/"
  }
 }
